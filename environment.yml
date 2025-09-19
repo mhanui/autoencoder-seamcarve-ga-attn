@@ -1,0 +1,16 @@
+name: seamcarve-ga-attn
+channels: [pytorch, nvidia, conda-forge, defaults]
+dependencies:
+  - python=3.10
+  - pytorch>=2.0
+  - torchvision>=0.15
+  - cudatoolkit
+  - numpy>=1.23
+  - pillow>=9.5
+  - pyyaml>=6.0
+  - opencv
+  - scikit-image>=0.22
+  - matplotlib>=3.7
+  - pip
+  - pip:
+      - tqdm>=4.65

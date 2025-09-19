@@ -1,0 +1,6 @@
+data:
+  name: bossbase
+  root: data/BOSSBase
+  split_ratio: [0.8, 0.1, 0.1]
+  img_size: 256
+  to_rgb: true
